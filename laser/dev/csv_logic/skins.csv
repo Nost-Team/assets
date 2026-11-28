@@ -169,4 +169,4 @@
 "SpeedyDefault","SpeedyDefault",,,,,,,,,,"max_tex.pvr","max_tex.pvr","max_tex.pvr","max_tex.pvr"
 "ShotgunTestGirlDefault","ShotgunTestGirlDefault",,,,,,,,,,"max_tex.pvr","max_tex.pvr","max_tex.pvr","max_tex.pvr"
 "CactusBoss","CactusBoss",,,,,,,,,,"cactus_boss.pvr","cactus_boss.pvr","cactus_boss.pvr","cactus_boss.pvr"
-"BaseballGladiator","BaseballGladiator",,3,,,150,"TID_SKIN_GLADIATOR","TID_SKIN_GLADIATOR_SHOP","TID_SKIN_INFO_NORMAL",,"bibi_gladiator_tex.pvr","bibi_gladiator_tex.pvr","bibi_gladiator_tex.pvr","bibi_gladiator_tex.pvr"
+"BaseballGladiator","BaseballGladiator",,3,,,150,"TID_SKIN_GLADIATOR","TID_SKIN_GLADIATOR_SHOP","TID_SKIN_INFO_NORMAL","max_geo.scw","bibi_gladiator_tex.pvr","bibi_gladiator_tex.pvr","bibi_gladiator_tex.pvr","bibi_gladiator_tex.pvr"
