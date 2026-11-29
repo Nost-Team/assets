@@ -170,3 +170,5 @@
 "ShotgunTestGirlDefault","ShotgunTestGirlDefault",,,,,,,,,,"max_tex.pvr","max_tex.pvr","max_tex.pvr","max_tex.pvr"
 "CactusBoss","CactusBoss",,,,,,,,,,"cactus_boss.pvr","cactus_boss.pvr","cactus_boss.pvr","cactus_boss.pvr"
 "BaseballGladiator","BaseballGladiator",,3,,,150,"TID_SKIN_GLADIATOR","TID_SKIN_GLADIATOR_SHOP","TID_SKIN_INFO_NORMAL","character_materials.scw","bibi_gladiator_tex.pvr","bibi_gladiator_tex.pvr","bibi_gladiator_tex.pvr","bibi_gladiator_tex.pvr"
+"MinigunDudeAprilFools","MinigunDudeAprilFools",,3,"HealstationAprilFools",,200,"TID_PAM1_SKIN","TID_PAM1_SKIN_SHOP","TID_SKIN_INFO_NORMAL",,"pam_egg_tex.pvr","pam_egg_tex.pvr","pam_egg_tex.pvr","pam_egg_tex.pvr"
+"HealstationAprilFools","HealstationAprilFools",,,,,,,,,,"pam_egg_turret_tex.pvr","pam_egg_turret_tex.pvr","pam_egg_turret_tex.pvr","pam_egg_turret_tex.pvr"
