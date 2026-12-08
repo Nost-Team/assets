@@ -173,7 +173,7 @@
 "MinigunDudeAprilFools","MinigunDudeAprilFools",,3,"HealstationAprilFools",,200,"TID_PAM1_SKIN","TID_PAM1_SKIN_SHOP","TID_SKIN_INFO_NORMAL",,"pam_egg_tex.pvr","pam_egg_tex.pvr","pam_egg_tex.pvr","pam_egg_tex.pvr"
 "HealstationAprilFools","HealstationAprilFools",,,,,,,,,,"pam_egg_turret_tex.pvr","pam_egg_turret_tex.pvr","pam_egg_turret_tex.pvr","pam_egg_turret_tex.pvr"
 "SpeedyLine","SpeedyLine",,3,,,150,"TID_SKIN_SPEEDY_LINE","TID_SKIN_SPWEDY_LINE_SHOP","TID_SKIN_INFO_NORMAL",,"max_cony_tex.pvr","max_cony_tex.pvr","max_cony_tex.pvr","max_cony_tex.pvr"
-"ClusterBombDudeSnowman","ClusterBombDudeSnowman",1,3,"ClusterBombPetSnowman",,80,"TID_SNOWMAN_TICK","TID_SNOWMAN_TICK_SHOP","TID_SKIN_INFO_MODEL_TEXTURE_ANIM_VFX",,"tick_snowman_tex.pvr","tick_snowman_tex.pvr","tick_snowman_tex.pvr","tick_snowman_tex.pvr"
+"ClusterBombDudeSnowman","ClusterBombDudeSnowman",1,3,,,80,"TID_SNOWMAN_TICK","TID_SNOWMAN_TICK_SHOP","TID_SKIN_INFO_MODEL_TEXTURE_ANIM_VFX",,"tick_snowman_tex.pvr","tick_snowman_tex.pvr","tick_snowman_tex.pvr","tick_snowman_tex.pvr"
 "ClusterBombPetSnowman","ClusterBombPetSnowman",,,,,,,,,,"tick_snowman_tex.pvr","tick_snowman_tex.pvr","tick_snowman_tex.pvr","tick_snowman_tex.pvr"
 "HammerDudeXmas","HammerDudeXmas",1,3,,,150,"TID_HOLIDAY_PARTY_FRANK","TID_HOLIDAY_PARTY_FRANK_SKIN_SHOP","TID_SKIN_INFO_MODEL_TEXTURE_ANIM_VFX",,"frank_xmasparty_tex.pvr","frank_xmasparty_tex.pvr","frank_xmasparty_tex.pvr","frank_xmasparty_tex.pvr"
 "LuchadorCorazon","LuchadorCorazon",,,,,80,"TID_EL_PRIMO_VALENTINES","TID_EL_PRIMO_VALENTINES_SHOP","TID_SKIN_INFO_MODEL_TEXTURE_VFX",,"primo_corazon_tex.pvr","primo_corazon_tex.pvr","primo_corazon_tex.pvr","primo_corazon_tex.pvr"
