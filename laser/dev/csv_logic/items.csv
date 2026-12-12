@@ -1,5 +1,5 @@
 "Name","ParentItemForSkin","FileName","ExportName","ExportNameEnemy","ShadowExportName","GroundGlowExportName","LoopingEffect","Value","Value2","TriggerRangeSubTiles","TriggerAreaEffect","CanBePickedUp","SpawnEffect","SCW","SCWEnemy","Layer"
-"string","String","string","string","string","string","string","string","int","int","int","string","boolean","string","string","string","string"
+"string","string","string","string","string","string","string","string","int","int","int","string","boolean","string","string","string","string"
 "Health",,"sc/effects.sc","soul","soul",,"pickup_glow_green","Health_fx",16000,,4,,"true","Spawn_plasmoid",,,"Above"
 "Speed",,"sc/effects.sc","red_pickup","red_pickup",,"pickup_glow_green","Health_fx",300,,4,,"true","Spawn_plasmoid",,,"Above"
 "DamageAndSpeed",,"sc/effects.sc",,,,"pickup_glow_green","power_up_bottle_sparkle",200,200,4,,"true","Spawn_buff","sc3d/item_power_up_bottle.scw","sc3d/item_power_up_bottle.scw","Above"
