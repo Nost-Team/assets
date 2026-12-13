@@ -74,3 +74,8 @@
 "base37",0,0,,,"sc/characters.sc","player_icon_max",70
 "base38",0,0,,,"sc/characters.sc","player_icon_carl",71
 "base39",0,0,,,"sc/characters.sc","player_icon_gene",72
+"base40",0,0,,,"sc/ui.sc","player_icon_colt_jadeagent",73
+"base41",0,0,,,"sc/ui.sc","player_icon_pam_egg_pam",74
+"base42",0,0,,,"sc/ui.sc","profile_icon_brock_retro",75
+"base43",0,0,,,"sc/ui.sc","profile_icon_max_cony",76
+"base44",0,0,,,"sc/ui.sc","profile_icon_mortis_retro",77
