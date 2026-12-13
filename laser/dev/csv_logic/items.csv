@@ -28,4 +28,4 @@
 "ClusterMine",,"sc/effects_brawler.sc","tick_def_atk2","tick_def_atk2_red","shadow_normal_circle",,,800,2000,200,"ClusterBombExplosion2","true",,,,"Above"
 "MineMecha","Mine","sc/effects_brawler.sc","bo_002_mine_blue","bo_002_mine_red",,,,,,,"Bo_def_ulti2_area",,"bo_def_ulti2_spawn",,,"Above"
 "MineGift","Mine","sc/effects_brawler_47.sc","bo_005_mine","bo_005_mine_red",,,,800,1150,3,"Bo_005_ulti2_area","true","bo_def_ulti2_spawn",,,"Above"
-"Tick003Mine",,"sc/effects_brawler.sc","tick_003_atk2","tick_def_atk2_red","shadow_normal_circle",,,800,2000,200,"ClusterBombExplosion2","true",,,,"Above"
+"Tick003Mine",,"sc/effects_brawler_47.sc","tick_003_atk2","tick_def_atk2_red","shadow_normal_circle",,,800,2000,200,"ClusterBombExplosion2","true",,,,"Above"
