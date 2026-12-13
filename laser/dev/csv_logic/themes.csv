@@ -14,3 +14,7 @@
 "PSG","sc/background_psg.sc","bgr_psg","sc/ui.sc",,,,"PSGMusic","true"
 "Phoenix","sc/background_phoenix.sc","bgr_phoenix","sc/ui.sc",,,,"PhoenixMusic","true"
 "StarrForce","sc/background_ox.sc","bgr_ox","sc/ui.sc",,,,"CosmoMusic","true"
+"Brawlidays2026","sc/background_brawlidays2021_fixed.sc","bgr_brawlidays2021","sc/ui.sc","particle_snow_","Snow",2,"Snow_brawl","true"
+"LNY2027","sc/background_lny24_fixed.sc","bgr_lny24",,,,,"Brawl_dawgs_menu","true
+"Brawlentines2027","sc/background_brawlentines_fixed.sc","bgr_brawlentines",,,,,"Brawl_dawgs_menu","true
+"Retropolis2","sc/background_retropolis2023_fixed.sc","bgr_retropolis",,,,,"Retropolis_menu","true
