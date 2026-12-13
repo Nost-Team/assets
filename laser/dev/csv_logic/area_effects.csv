@@ -1,7 +1,5 @@
 "Name","ParentAreaEffectForSkin","FileName","OwnExportName","BlueExportName","RedExportName","NeutralExportName","Layer","ExportNameTop","ExportNameObject","Effect","LoopingEffect","AllowEffectInterrupt","ServerControlsFrame","Scale","TimeMs","Radius","Damage","CustomValue","Type","IsPersonal","BulletExplosionBullet","BulletExplosionBulletDistance","BulletExplosionItem","DestroysEnvironment","PushbackStrength","PushbackStrengthSelf","PushbackDeadzone","CanStopGrapple","FreezeStrength","FreezeTicks","ShouldShowEvenIfOutsideScreen","SameAreaEffectCanNotDamageMs","DontShowToEnemy"
 "string","string","string","string","string","string","string","string","string","string","string","string","boolean","boolean","int","int","int","int","int","string","boolean","string","int","string","boolean","int","int","int","boolean","int","int","boolean","int","boolean","boolean"
-"Tick003Explosion","ClusterBombExplosion","sc/effects.sc",,,,,"GroundHigh",,,"tick_003_atk1_explode",,,,100,700,800,,3,"BulletExplosion",,,6,"Tick003Mine",,,,,,,,,,,
-"Tick003Explosion2","ClusterBombExplosion2","sc/effects.sc",,,,,"GroundHigh",,,"brock_def_ultiExp_blue",,,,100,700,468,99,,"Damage",,,,,,,,,,,,,,,
 "Brock_def_atk_area",,"sc/effects.sc",,,,,"GroundHigh",,,"brock_def_explosion_blue",,,,70,700,300,,,"Damage",,,,,,,,,,,,,,,
 "Brock_def_ulti_area",,"sc/effects.sc",,,,,"GroundHigh",,,"brock_def_ultiExp_blue",,,,100,700,450,,,"Damage",,,,,"true",,,,,,,,,,
 "Brock_002_atk_area","Brock_def_atk_area","sc/effects.sc",,,,,"GroundHigh",,,"brock_002_explosion_blue",,,,70,,,,,,,,,,,,,,,,,,,,
@@ -64,6 +62,8 @@
 "ExplosionSpawn",,"sc/effects.sc","meteor_area_effect","meteor_area_effect","meteor_area_effect",,"Above","meteor_ball_animation",,"meteor_warning",,,,126,2500,800,,,"Effect",,,,,,,,,,,,"true",,,
 "ClusterBombExplosion",,"sc/effects.sc",,,,,"GroundHigh",,,"tick_def_atk1_explode",,,,100,700,800,,3,"BulletExplosion",,,6,"ClusterMine",,,,,,,,,,,
 "ClusterBombExplosion2",,"sc/effects.sc",,,,,"GroundHigh",,,"brock_def_ultiExp_blue",,,,100,700,468,99,,"Damage",,,,,,,,,,,,,,,
+"Tick003Explosion","ClusterBombExplosion","sc/effects.sc",,,,,"GroundHigh",,,"tick_003_atk1_explode",,,,100,700,800,,3,"BulletExplosion",,,6,"ClusterMine",,,,,,,,,,,
+"Tick003Explosion2","ClusterBombExplosion2","sc/effects.sc",,,,,"GroundHigh",,,"brock_def_ultiExp_blue",,,,100,700,468,99,,"Damage",,,,,,,,,,,,,,,
 "Sandstorm",,"sc/effects_brawler.sc",,,,,"GroundHigh",,,"sandy_def_ulti_loop",,,,1000,9000,2000,,,"SmokeScreen",,,,,,,,,,,,,,,
 "EventHealing",,"sc/effects.sc","healing_mushroom_area_effect_02","healing_mushroom_area_effect_02","healing_mushroom_area_effect_02",,"GroundHigh",,,,"mushroom_heal",,,125,5000,1000,-1000,,"Hot",,,,,,,,,,,,,,,
 "HealingSpawn",,"sc/effects.sc","healing_mushroom_area_effect","healing_mushroom_area_effect","healing_mushroom_area_effect",,"GroundHigh",,,"healing_spawn",,,,125,2500,800,,,"Effect",,,,,,,,,,,,,,,
