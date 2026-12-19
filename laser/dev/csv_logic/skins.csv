@@ -181,3 +181,4 @@
 "BowDudeSanta","BowDudeSanta",1,4,,,80,"TID_SANTA_BO_SKIN","TID_SANTA_BO_SKIN_SHOP","TID_SKIN_INFO_MODEL_TEXTURE_ANIM_VFX",,"bo_santa_tex.pvr","bo_santa_tex.pvr","bo_santa_tex.pvr","bo_santa_tex.pvr"
 "CactusLog","CactusLog",1,4,,,80,"TID_LOG_SPIKE_SKIN","TID_LOG_SPIKE_SKIN_SHOP","TID_SKIN_INFO_MODEL_TEXTURE_VFX",,"spike_log_tex.pvr","spike_log_tex.pvr","spike_log_tex.pvr","spike_log_tex.pvr"
 "SpeedyTracksuit","SpeedyTracksuit",,,,,80,"TID_STREETWEAR_MAX_SKIN","TID_STREETWEAR_MAX_SKIN_SHOP","TID_SKIN_INFO_MODEL_TEXTURE",,"max_tracksuit_tex.pvr","max_tracksuit_tex.pvr","max_tracksuit_tex.pvr","max_tracksuit_tex.pvr"
+"TntGuyRetroGift","TntGuyRetroGift",,3,,,80,"TID_DYNAMIKE_GIFT_SKIN","TID_DYNAMIKE_GIFT_SKIN_SHOP","TID_SKIN_INFO_FX",,"dynamike_gift_tex.pvr","dynamike_gift_tex.pvr","dynamike_gift_tex.pvr","dynamike_gift_tex.pvr"
