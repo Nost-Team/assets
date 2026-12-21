@@ -45,6 +45,7 @@
 "hero27",0,0,,"ClusterBombDude","sc/ui.sc","player_icon_tick",24
 "hero28",0,0,,"Arcade","sc/ui.sc","player_icon_8bit",25
 "hero29",0,0,,"Sandstorm","sc/ui.sc","player_icon_sandy",44
+"hero32",0,0,,"ShotgunTestGirl","sc/ui.sc","player_icon_max",73
 "base9",0,0,,,"sc/characters.sc","player_icon_shelly",45
 "base10",0,0,,,"sc/characters.sc","player_icon_colt",46
 "base11",0,0,,,"sc/characters.sc","player_icon_brock",47
@@ -73,3 +74,9 @@
 "base37",0,0,,,"sc/characters.sc","player_icon_max",70
 "base38",0,0,,,"sc/characters.sc","player_icon_carl",71
 "base39",0,0,,,"sc/characters.sc","player_icon_gene",72
+"base40",0,0,,,"sc/ui.sc","player_icon_colt_jadeagent",73
+"base41",0,0,,,"sc/ui.sc","player_icon_pam_egg_pam",74
+"base42",0,0,,,"sc/ui.sc","profile_icon_brock_retro",75
+"base43",0,0,,,"sc/ui.sc","profile_icon_max_cony",76
+"base44",0,0,,,"sc/ui.sc","profile_icon_mortis_retro",77
+"base45",0,0,,,"sc/ui.sc","player_icon_colt_jadeagent",78
