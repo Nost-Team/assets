@@ -89,3 +89,11 @@ RuffsUlti,Attack,true,true,true,250,150,,23,,,,1000,100,0,,1,,true,,,,,,,,,Ruffs
 "SpeedyWeapon","Attack","true","true","true",50,450,,25,,1300,4,250,100,30,6,1,,"true",,,,,,,,,"SpeedyProjectile",,,,,,,,,"sc/ui.sc","rapid_fire_button","colt_def_atk",,,,,,,
 "SpeedyUlti","AreaBuff","true",,"true",50,4000,,,,,,,,,,,,,,,,,,,,,,,"SpeedyUltiArea",,,,,,,"sc/ui.sc","button_sprint",,,,"Dummy_effect",,,,
 "DrillerUlti","Attack",,"true","true",250,1000,500,,,,,,,,,,,,,1000,,,,,,,,,"DrillerUltiArea",,,,"skillicon_hammer_ulti",,,"sc/ui.sc","driller_def_ulti_use",,"Dummy_effect",,,,,,
+SpikeBossRapidFire,Attack,,true,,50,1850,1250,40,,1250,3,700,300,60,3,1,,true,,,,,,,,,SpikeBossProjectile,,,,,,,,,sc/ui.sc,rapid_fire_button,cactus_boss_special_attack,,,,,,,true
+SpikeBossRapidFire2,Attack,,true,,50,1850,1250,50,,1250,3,800,200,60,3,1,,true,,,,,,,,,SpikeBossProjectile2,,,,,,,,,sc/ui.sc,rapid_fire_button,cactus_boss_special_attack,,,,,,,true
+SpikeBossRapidFire3,Attack,,true,,50,2000,800,60,,1250,3,950,180,80,3,1,,true,,,,,,,,,SpikeBossProjectile3,,,,,,,,,sc/ui.sc,rapid_fire_button,cactus_boss_special_attack,,,,,,,true
+SpikeBossRapidFire4,Attack,,true,,50,2200,800,60,,1250,3,1100,140,85,3,1,,true,,,,,,,,,SpikeBossProjectile4,,,,,,,,,sc/ui.sc,rapid_fire_button,cactus_boss_special_attack,,,,,,,true
+SpikeBossUlti,Attack,true,true,,250,150,,23,,,,400,100,0,,1,,true,,,,1,5,,,,CactusUltiProjectile,CactusMini1,,,,,skillicon_bigger_granade,,,sc/ui.sc,plasma_bomb_button,cactus_boss_attack_ulti,,,,,,,true
+SpikeBossUlti2,Attack,true,true,,230,150,,30,,,,700,100,0,,1,,true,,,,1,6,,,,CactusBossNovaProjectile,CactusMini2,,,,,skillicon_bigger_granade,,,sc/ui.sc,plasma_bomb_button,cactus_boss_attack_ulti,,,,,,,true
+SpikeBossUlti3,Attack,true,true,,190,150,,35,,,,1000,100,70,,1,,true,,,,2,8,,,,CactusBossThornProjectile3,CactusMini2,,,,,skillicon_bigger_granade,,,sc/ui.sc,plasma_bomb_button,cactus_boss_attack_ulti,,,,,,,true
+SpikeBossUlti4,Attack,true,true,,150,150,,40,,,,1300,120,100,,1,,true,,,,2,8,,,,CactusBossThornProjectile4,CactusMini3,,,,,skillicon_bigger_granade,,,sc/ui.sc,plasma_bomb_button,cactus_boss_attack_ulti,,,,,,,true
